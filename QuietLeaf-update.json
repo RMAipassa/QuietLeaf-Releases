@@ -1,7 +1,7 @@
 {
-  "apk": "QuietLeaf-0.13.5.apk",
-  "sha256": "6db3541c9b1da3669805dc8d70e7176bf17b257daa6d9eebcd09bf335d74119a",
-  "versionCode": 34,
-  "versionName": "0.13.5",
-  "assetApiUrl": "https://api.github.com/repos/RMAipassa/QuietLeaf-Releases/releases/assets/771034766"
+  "apk": "QuietLeaf-0.13.6.apk",
+  "sha256": "958292293b23af0b78bca8628a46e4d704a6c430a673da7306b0e50dfbd7dd2d",
+  "versionCode": 35,
+  "versionName": "0.13.6",
+  "assetApiUrl": "https://api.github.com/repos/RMAipassa/QuietLeaf-Releases/releases/assets/837948418"
 }
